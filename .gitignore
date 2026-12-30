@@ -1,0 +1,16 @@
+# build output
+*.exe
+*.pdb
+*.o
+*.obj
+
+# dumps the headless mode writes
+*.rgb
+*.wav
+*.log
+
+# roms and their save data - these do not belong in the repo
+*.nes
+*.fds
+*.sav
+*.srm
